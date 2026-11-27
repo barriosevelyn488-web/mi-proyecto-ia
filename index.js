@@ -20,7 +20,8 @@ async function consultarIA(preguntaUsuario) {
     console.log("Consultando a la IA...\n");
 
     const interaction = await client.interactions.create({
-      model: "gemini-4-hydrogen",
+      // Si "gemini-4-hydrogen" presenta alta demanda temporal (503), "gemini-3.6-flash" responde al instante
+      model: "gemini-3.6-flash",
       system_instruction: INSTRUCCIONES_IA,
       input: preguntaUsuario,
     });

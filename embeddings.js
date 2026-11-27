@@ -87,7 +87,8 @@ async function consultarConEmbeddings(preguntaUsuario) {
 
     // C) Enviamos el documento encontrado + la pregunta a la IA con nuestras INSTRUCCIONES_IA
     const interaction = await client.interactions.create({
-      model: "gemini-4-hydrogen",
+      // Si "gemini-4-hydrogen" presenta alta demanda temporal (503), "gemini-3.6-flash" responde al instante
+      model: "gemini-3.6-flash",
       system_instruction: INSTRUCCIONES_IA,
       input: `CONTEXTO: ${mejorDocumento.texto}\n\nPREGUNTA: ${preguntaUsuario}`,
     });
