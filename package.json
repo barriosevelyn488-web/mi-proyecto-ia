@@ -1,10 +1,11 @@
 {
   "name": "mi-proyecto-ia",
   "version": "1.0.0",
-  "description": "Integración básica con la API de Gemini en Node.js usando @google/genai.",
+  "description": "Ejemplos de integración con la API de Gemini y Embeddings en Node.js usando @google/genai.",
   "main": "index.js",
   "scripts": {
-    "start": "node --env-file=.env index.js"
+    "start": "node --env-file=.env index.js",
+    "embeddings": "node --env-file=.env embeddings.js"
   },
   "keywords": [],
   "author": "",

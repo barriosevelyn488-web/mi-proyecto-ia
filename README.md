@@ -1,6 +1,9 @@
 # mi-proyecto-ia
 
-Ejemplo práctico de integración con la API de Gemini en **Node.js** (ES Modules) utilizando el SDK oficial [`@google/genai`](https://www.npmjs.com/package/@google/genai) y carga nativa de variables de entorno.
+Ejemplos prácticos de integración con la API de Gemini en **Node.js** (ES Modules) utilizando el SDK oficial [`@google/genai`](https://www.npmjs.com/package/@google/genai) y carga nativa de variables de entorno:
+
+1. **Consulta simple (`index.js`):** Instrucciones de sistema + generación de texto con `client.interactions.create`.
+2. **Búsqueda semántica con Embeddings (`embeddings.js`):** Generación de vectores con `gemini-embedding-2`, cálculo de similitud de coseno y respuesta basada en contexto (mini-RAG).
 
 ## Estructura del proyecto
 
@@ -9,6 +12,7 @@ mi-proyecto-ia/
 ├── .env.example
 ├── .gitignore
 ├── index.js
+├── embeddings.js
 ├── package.json
 └── package-lock.json
 ```
@@ -38,14 +42,18 @@ GEMINI_API_KEY=pega_aqui_tu_api_key_sin_comillas
 
 ## Ejecución
 
-Ejecuta el script cargando las variables del archivo `.env`:
+### 1. Consulta simple (`index.js`)
 
 ```bash
 node --env-file=.env index.js
+# o también:
+npm start
 ```
 
-O usando el script configurado en `package.json`:
+### 2. Consulta con Embeddings y Similitud de Coseno (`embeddings.js`)
 
 ```bash
-npm start
+node --env-file=.env embeddings.js
+# o también:
+npm run embeddings
 ```
