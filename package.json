@@ -1,0 +1,16 @@
+{
+  "name": "mi-proyecto-ia",
+  "version": "1.0.0",
+  "description": "Integración básica con la API de Gemini en Node.js usando @google/genai.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --env-file=.env index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@google/genai": "^3.6.1"
+  }
+}
